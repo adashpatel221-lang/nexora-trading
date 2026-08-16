@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexora Trading</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #07111f;
+      color: white;
+    }
+
+    header {
+      padding: 20px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0b1728;
+      border-bottom: 1px solid #1c314b;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #00e5ff;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 15px;
+    }
+
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #07111f, #102743);
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #00e5ff;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #b7c5d6;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 28px;
+      background: #00e5ff;
+      color: #06101c;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 70px 7%;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 32px;
+      margin-bottom: 35px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: #0d1b2e;
+      padding: 30px 20px;
+      border-radius: 12px;
+      border: 1px solid #203750;
+    }
+
+    .card h3 {
+      color: #00e5ff;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #aebdce;
+      line-height: 1.5;
+    }
+
+    .contact {
+      background: #0b1728;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #8192a6;
+      border-top: 1px solid #1c314b;
+    }
+
+    @media (max-width: 700px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">NEXORA</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div>
+      <h1>Trade Smarter with <span>Nexora</span></h1>
+
+      <p>
+        Explore the world of trading with powerful tools,
+        market insights and a modern trading experience.
+      </p>
+
+      <a href="#features" class="btn">Explore Now</a>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <h2>Our Features</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Market Insights</h3>
+        <p>
+          Stay informed with useful market information
+          and trading insights.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Trading Tools</h3>
+        <p>
+          Discover simple tools designed to help you
+          understand the market.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Learn Trading</h3>
+        <p>
+          Learn trading concepts and improve your
+          knowledge step by step.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About Nexora</h2>
+
+    <p>
+      Nexora Trading is a modern educational trading platform
+      concept created to provide a simple and clean experience
+      for people interested in financial markets.
+    </p>
+  </section>
+
+  <section class="section contact" id="contact">
+    <h2>Get Started</h2>
+
+    <p>
+      Ready to explore trading?
+    </p>
+
+    <a href="mailto:contact@nexoratrading.com" class="btn">
+      Contact Us
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Nexora Trading. All Rights Reserved.
+  </footer>
+
+</body>
+          </html>
